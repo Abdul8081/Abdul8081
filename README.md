@@ -82,13 +82,6 @@ Git • Postman • Swagger • Jira • Bitbucket • VS Code
 - Exploring backend systems, **REST APIs, databases, and distributed application workflows**
 - Exploring **RAG-based AI systems** and the architecture behind L&T's **Heera Plus** custom AI chatbot
 
-### 💼 Software Engineer Intern — Wakefit
-- Built **production-level features** across frontend and backend systems
-- Developed frontend features using **React, Next.js, and TypeScript**
-- Developed backend APIs using **Node.js and Python (Django)**
-- Worked with **MongoDB and PostgreSQL** in production environments
-- Collaborated with **Agile teams** using Jira, Bitbucket, and Git
-
 ---
 
 ### 🔧 Full-Stack Intern — TIH IIT Bhilai
